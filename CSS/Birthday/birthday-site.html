@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&display=swap" rel="stylesheet">
+
+        <style>
+            body {
+                text-align: center;
+                font-family: "Happy Monkey", system-ui;
+                color: #ffffff;
+                background: linear-gradient(#a2d2ff, #EFB0C9);
+            }
+
+            #bff-img {
+                width: 150px;
+                border-radius: 50%;
+                border: 5px solid #EFB0C9; 
+            }
+
+            h1, h2, h3, h4, p {
+                text-shadow: 0 0 1px black;
+            }
+
+            #bday-age {
+                background-color: #EFB0C9;
+                padding: 5px 10px;
+                border-radius: 5px;
+                margin: 15px 0 10px 0;
+            }
+
+            #bday-date {
+                background-color: #EFB0C9;
+                margin: 0;
+                padding: 5px 10px;
+                border-radius: 5px;
+            }
+
+            #header {
+                display: flex;
+                align-items: center;
+                flex-direction: column;
+            }
+
+            .gift-section {
+                margin: 50px;
+            }
+
+            .gift-title {
+                margin-bottom: 10px;
+            }
+
+            .gift-img {
+                width: 400px;
+                border: 5px solid white;
+                border-radius: 5px;
+                height: 400px;
+                background-image: url("gift-cover.jpg");
+                background-size: cover;
+                margin: 0 auto;
+            }
+
+            #gift-img-happy:hover {
+                background-image: url("happy.gif");
+            }
+
+            #gift-img-hot:hover {
+                background-image: url("hot.gif");
+            }
+
+            #gift-img-genius:hover {
+                background-image: url("genius.gif");
+            }
+
+            #gift-img-badass:hover {
+                background-image: url("badass.gif");
+            }
+
+            #gift-img-cheers {
+                height: 200px;
+            }
+
+            #gift-img-cheers:hover {
+                background-image: url("cheers.gif");
+            }
+
+            #footer {
+                width: 400px;
+                margin: 40px auto 20px auto;
+                font-style: italic;
+            }
+
+            a {
+                color: white;
+            }
+        </style>
+
+    </head>
+    <body>
+        <div id="header">
+            <h1>Today is Nick's Birthday 🎉</h1>
+            <img id="bff-img" src="nick.jpg">
+            <h2 id="bday-age">24 years old</h2>
+            <h4 id="bday-date">01.11.2022</h4>
+        </div>
+
+        <div class="gift-section">
+            <h2 class="gift-title">Here's how happy I am for you today🥳</h2>
+            <h3 class="gift-hint">(Hover over the gift)</h3>
+            <div class="gift-img" id="gift-img-happy"></div> 
+            
+         <div class="gift-section">
+            <h2 class="gift-title">How people react when you enter the room😍</h2>
+            <div class="gift-img" id="gift-img-hot"></div>
+
+        <div class="gift-section">
+            <h2 class="gift-title">If I had to describe you with one word👇</h2>
+            <div class="gift-img" id="gift-img-genius"></div>
+
+        <div class="gift-section">
+            <h2 class="gift-title">The only person as badass as you💪</h2>
+            <div class="gift-img" id="gift-img-badass"></div>
+
+        <div class="gift-section">
+            <h2 class="gift-title">This one's for you, my friend🥂</h2>
+            <div class="gift-img" id="gift-img-cheers"></div>
+
+        <p id="footer">Want to create your own birthday GIFt site?<a href="https://scrimba.com/learn/htmlandcss" target="_blank">Take this HTML & CSS course</a></p>
+        </div>
+    </body>
+</html>
